@@ -55,7 +55,7 @@ Luego instalar schema DB Mysql
 
 * Para ejecutar, setear  los permisos y ejecutar
 
-`chmod 777 /opt/ips_start.sh `
+`chmod 777 /opt/ips-mikrotik-suricata/ips_start.sh `
 
 `/opt/ips-mikrotik-suricata/./ips_start.sh `
 
