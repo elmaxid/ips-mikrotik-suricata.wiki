@@ -65,3 +65,9 @@ Luego instalar schema DB Mysql
 Funcionamiento:
 
 Para que el Suricata reciba el tráfico del MikroTik RouterOS hay que redirecionar el tráfico, esto se puede realizar con Packet Sniffer o con Mangle Send To TZSP Action.
+
+
+----
+Captura de Pantalla Firewall
+
+![MikroTik IPS Suricata](https://raw.githubusercontent.com/elmaxid/ips-mikrotik-suricata/d25d1cbbcab8df91cf921d9b21c0b38b34ca6c34/mikrotik%20ips%20suricata.png)
