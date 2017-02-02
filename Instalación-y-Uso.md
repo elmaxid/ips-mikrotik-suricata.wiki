@@ -45,7 +45,7 @@ Para instalar hay que descargar el archivo y copiarlo al directorio /opt/ips-mik
 
 `cd ips-mikrotik-suricata.git`
 
--- **Para instalar y configurar**
+### **Para instalar y configurar**
 
 * Configurar archivo config.php  con los datos de la MySQL DB y MikroTik RouterOS API Access
 
@@ -62,12 +62,12 @@ Luego instalar schema DB Mysql
 
 ----
 
-Funcionamiento:
+### Funcionamiento:
 
 Para que el Suricata reciba el tráfico del MikroTik RouterOS hay que redirecionar el tráfico, esto se puede realizar con Packet Sniffer o con Mangle Send To TZSP Action.
 
 
 ----
-Captura de Pantalla Firewall
+### Captura de Pantalla Firewall:
 
 ![MikroTik IPS Suricata](https://raw.githubusercontent.com/elmaxid/ips-mikrotik-suricata/d25d1cbbcab8df91cf921d9b21c0b38b34ca6c34/mikrotik%20ips%20suricata.png)
