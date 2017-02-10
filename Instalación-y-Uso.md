@@ -74,7 +74,7 @@ chmod 777 /opt/ps-mikrotik-suricata.git/ips_start.sh
 
 ### Funcionamiento:
 
-Para que el Suricata reciba el tráfico del MikroTik RouterOS hay que redirecionar el tráfico, esto se puede realizar con Packet Sniffer o con Mangle Send To TZSP Action.
+Para que el Suricata reciba el tráfico del MikroTik RouterOS hay que redirecionar el mismo, esto se puede realizar con Packet Sniffer o con Mangle Send To TZSP Action.
 
 
 ----
