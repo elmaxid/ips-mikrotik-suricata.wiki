@@ -11,10 +11,11 @@ Inspirado en un post de Tom Fisk del foro de MikroTik: http://forum.mikrotik.com
 
 ### Funcionalidades
 
-* Detecta alertas de Suricata y se conecta al RouterOS para bloquear el ataque
-* Notificación de acción:
-		* Correo electrónico
-		* Telegram (API Bot)
+Detecta alertas de Suricata y se conecta al RouterOS para bloquear el ataque
+
+###Notificación de acción:
+* Correo electrónico
+* Telegram (API Bot)
 
 
 ### Instalación: 
